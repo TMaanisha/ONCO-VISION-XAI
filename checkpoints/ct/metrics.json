@@ -1,0 +1,58 @@
+{
+    "modality": "CT",
+    "model": "resnet18",
+    "best_epoch": 2,
+    "best_val_acc": 0.9207317073170732,
+    "test_acc": 0.9390243902439024,
+    "test_loss": 0.227875213615778,
+    "classification_report": {
+        "benign": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 18.0
+        },
+        "malignant": {
+            "precision": 1.0,
+            "recall": 0.9880952380952381,
+            "f1-score": 0.9940119760479041,
+            "support": 84.0
+        },
+        "normal": {
+            "precision": 0.8611111111111112,
+            "recall": 1.0,
+            "f1-score": 0.9253731343283582,
+            "support": 62.0
+        },
+        "accuracy": 0.9390243902439024,
+        "macro avg": {
+            "precision": 0.9537037037037037,
+            "recall": 0.8293650793650794,
+            "f1-score": 0.8620172590143097,
+            "support": 164.0
+        },
+        "weighted avg": {
+            "precision": 0.9474932249322493,
+            "recall": 0.9390243902439024,
+            "f1-score": 0.9321350019291595,
+            "support": 164.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            9,
+            0,
+            9
+        ],
+        [
+            0,
+            83,
+            1
+        ],
+        [
+            0,
+            0,
+            62
+        ]
+    ]
+}
