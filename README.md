@@ -234,10 +234,12 @@ python predict.py --image "dataset/PREPROCESSED/ct/test/malignant/malignant_Mali
 
 > **DISCLAIMER:** This project is an academic and research prototype developed for educational and experimental evaluation of interpretability algorithms in medical imaging. It is **not** an FDA or CE-cleared medical device and is **not** intended for autonomous clinical diagnosis or treatment planning. All AI outputs, Grad-CAM heatmaps, and probability scores must be independently reviewed and verified by a licensed medical practitioner.
 
-## Developers
+---
+## 👩‍💻 Developers
 
-  **Cannis Nikkitha** — [@Cannis Nikitha](https://github.com/cannis-nikitha)  
+* **Cannis Nikitha** — [@cannis-nikitha](https://github.com)  
   *Integrated M.Sc. Software Systems (3rd Year), PSG College of Technology*
-* **Maanisha T** — [@TMaanisha](https://github.com/TMaanisha)  
+* **Maanisha T** — [@TMaanisha](https://github.com)  
   *Integrated M.Sc. Software Systems (3rd Year), PSG College of Technology*
+
 
