@@ -237,9 +237,9 @@ python predict.py --image "dataset/PREPROCESSED/ct/test/malignant/malignant_Mali
 ---
 ## 👩‍💻 Developers
 
-* **Cannis Nikitha** — [@cannis-nikitha](https://github.com)  
+* **Cannis Nikitha** — [@cannis-nikitha](https://github.com/cannis-nikitha)  
   *Integrated M.Sc. Software Systems (3rd Year), PSG College of Technology*
-* **Maanisha T** — [@TMaanisha](https://github.com)  
+* **Maanisha T** — [@TMaanisha](https://github.com/TMaanisha)  
   *Integrated M.Sc. Software Systems (3rd Year), PSG College of Technology*
 
 
