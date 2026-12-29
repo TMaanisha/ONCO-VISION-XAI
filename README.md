@@ -14,6 +14,20 @@ The **Clinical Medical Imaging Diagnostics Studio** is an AI-powered medical ima
 
 Unlike opaque black-box classifiers that only output class labels, this system integrates **Explainable AI (Grad-CAM)** to visually highlight the exact anatomical regions influencing model decisions, computes clinically vital metrics (such as the **F2-Score**), flags uncertain predictions for mandatory human radiologist review, and compiles comprehensive, downloadable **PDF Diagnostic Reports**.
 
+## 1.1 sample input,output screenshots
+---
+
+## 📸 Screenshots
+
+### Clinical Diagnostics Studio Home
+![OncoVision Home](screenshots/home.png)
+
+### Scan Upload & Explainable AI (Grad-CAM) Output
+![OncoVision Input and Grad-CAM Output](screenshots/input.png)
+
+### Automated Clinical PDF Diagnostic Report
+📄 **[View / Download Generated Clinical Diagnostic Report (PDF)](sample/diagonistic-report.pdf)**
+
 ---
 
 ## 2. Problem Statement
@@ -219,3 +233,11 @@ python predict.py --image "dataset/PREPROCESSED/ct/test/malignant/malignant_Mali
 ## 9. Safety, Privacy, and Regulatory Disclaimer
 
 > **DISCLAIMER:** This project is an academic and research prototype developed for educational and experimental evaluation of interpretability algorithms in medical imaging. It is **not** an FDA or CE-cleared medical device and is **not** intended for autonomous clinical diagnosis or treatment planning. All AI outputs, Grad-CAM heatmaps, and probability scores must be independently reviewed and verified by a licensed medical practitioner.
+
+## Developers
+
+  **Cannis Nikkitha** — [@Cannis Nikitha](https://github.com/cannis-nikitha)  
+  *Integrated M.Sc. Software Systems (3rd Year), PSG College of Technology*
+* **Maanisha T** — [@TMaanisha](https://github.com/TMaanisha)  
+  *Integrated M.Sc. Software Systems (3rd Year), PSG College of Technology*
+
